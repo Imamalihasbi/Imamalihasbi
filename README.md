@@ -1,43 +1,62 @@
-<!-- 
+<!--
   Save as: README.md
   In repo named: <your-github-username>/<your-github-username>
 -->
-### hi, i'm imam 👋
-programmer based in Bogor. currently learning my way around next.js and prisma.
-mostly building things i'd want to use myself.
 
----
+<div align="center">
 
-#### currently listening
-<a href="https://open.spotify.com/user/31kiblkcfx5uco4z2tg4uiat7gry">
-  <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31kiblkcfx5uco4z2tg4uiat7gry&cover_image=true&theme=novatorem&show_offline=true&background_color=fefae0&interchange=false&bar_color=606c38&bar_color_cover=false" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=EAE6DA&height=230&section=header&text=Imam%20Ali%20Hasbi&fontSize=54&fontColor=141413&fontAlignY=36&desc=Junior%20Software%20Engineer&descSize=22&descAlignY=58&descColor=3D3D3A&animation=fadeIn" alt="Imam Ali Hasbi — Junior Software Engineer" width="100%" />
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=D6D1C4&center=true&vCenter=true&width=600&height=30&lines=Full-stack+web+%26+mobile+developer;Building+things+i'd+want+to+use+myself;Based+in+Bogor%2C+Indonesia+%F0%9F%87%AE%F0%9F%87%A9" alt="typing intro" />
 
-#### what i work with
-<img src="https://skillicons.dev/icons?i=nextjs,ts,react,tailwind,prisma,postgres,nodejs,git,vscode&theme=light" />
+<br/>
 
-![Next.js](https://img.shields.io/badge/next.js-606c38?style=flat-square&logo=next.js&logoColor=fefae0)
-![TypeScript](https://img.shields.io/badge/typescript-606c38?style=flat-square&logo=typescript&logoColor=fefae0)
-![React](https://img.shields.io/badge/react-606c38?style=flat-square&logo=react&logoColor=fefae0)
-![Tailwind](https://img.shields.io/badge/tailwind-606c38?style=flat-square&logo=tailwindcss&logoColor=fefae0)
-![Prisma](https://img.shields.io/badge/prisma-bc6c25?style=flat-square&logo=prisma&logoColor=fefae0)
-![PostgreSQL](https://img.shields.io/badge/postgres-bc6c25?style=flat-square&logo=postgresql&logoColor=fefae0)
-![Node.js](https://img.shields.io/badge/node-bc6c25?style=flat-square&logo=node.js&logoColor=fefae0)
+<a href="mailto:imamalihasbi90@gmail.com"><img src="https://img.shields.io/badge/email-EAE6DA?style=for-the-badge&logo=gmail&logoColor=141413" alt="Email" /></a>
+<a href="https://linkedin.com/in/imam-ali-hasbi-371048229"><img src="https://img.shields.io/badge/linkedin-EAE6DA?style=for-the-badge&logo=linkedin&logoColor=141413" alt="LinkedIn" /></a>
+<a href="https://instagram.com/imamalihasbi"><img src="https://img.shields.io/badge/instagram-EAE6DA?style=for-the-badge&logo=instagram&logoColor=141413" alt="Instagram" /></a>
 
----
+</div>
 
-#### stats
+<br/>
+
+<div align="center">
+
+### 👨‍💻 about
+
+Junior software engineer who enjoys turning ideas into working products,<br/>
+from the database all the way to the UI.
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 🧰 tech stack
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,express,go,dart,flutter,spring,maven,tomcat,prisma,postgres,mysql,firebase,git,github,vscode,npm,postman,jira&theme=light&perline=8" alt="tech stack" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/JWT-EAE6DA?style=flat-square&logo=jsonwebtokens&logoColor=141413" alt="JWT" />
+<img src="https://img.shields.io/badge/Canva-EAE6DA?style=flat-square&logo=canva&logoColor=141413" alt="Canva" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 📊 github stats
+
 <a href="https://github.com/imamalihasbi">
-  <img src="https://streak-stats.demolab.com?user=imamalihasbi&theme=transparent&hide_border=true&background=fefae0&stroke=606c38&ring=bc6c25&fire=bc6c25&currStreakNum=283618&sideNums=283618&currStreakLabel=606c38&sideLabels=606c38&dates=606c38&excludeDaysLabel=606c38" />
+  <img src="https://streak-stats.demolab.com?user=imamalihasbi&theme=transparent&hide_border=true&background=EAE6DA&stroke=C2BDAE&ring=141413&fire=141413&currStreakNum=141413&sideNums=141413&currStreakLabel=141413&sideLabels=3D3D3A&dates=6B6A64&excludeDaysLabel=6B6A64" alt="GitHub streak" />
 </a>
 
----
+<br/><br/>
 
-#### activity
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=imamalihasbi&bg_color=fefae0&color=283618&line=606c38&point=bc6c25&area=true&hide_border=true" />
+<img src="https://ghchart.rshah.org/D6D1C4/imamalihasbi" alt="Contribution graph" width="90%" />
 
----
+</div>
 
-<sub>reach me: [email](mailto:imamalihasbi90@gmail.com) · [linkedin](https://linkedin.com/in/imam-ali-hasbi-371048229) · [instagram](https://instagram.com/imamalihasbi)</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=EAE6DA&height=110&section=footer" alt="footer" width="100%" />

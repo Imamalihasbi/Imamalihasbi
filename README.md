@@ -1,6 +1,7 @@
 <!--
   Save as: README.md
   In repo named: <your-github-username>/<your-github-username>
+  Also upload the folder: assets/ (jwt.svg, jira.svg)
 -->
 
 <div align="center">
@@ -34,12 +35,37 @@ from the database all the way to the UI.
 
 ### 🧰 tech stack
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,express,go,dart,flutter,spring,maven,tomcat,prisma,postgres,mysql,firebase,git,github,vscode,npm,postman,jira&theme=light&perline=8" alt="tech stack" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs&theme=light" width="48" height="48" alt="Next.js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=react&theme=light" width="48" height="48" alt="React" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=ts&theme=light" width="48" height="48" alt="TypeScript" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=js&theme=light" width="48" height="48" alt="JavaScript" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=tailwind&theme=light" width="48" height="48" alt="Tailwind CSS" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=nodejs&theme=light" width="48" height="48" alt="Node.js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=express&theme=light" width="48" height="48" alt="Express" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=go&theme=light" width="48" height="48" alt="Go" />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dart&theme=light" width="48" height="48" alt="Dart" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=flutter&theme=light" width="48" height="48" alt="Flutter" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=spring&theme=light" width="48" height="48" alt="Spring" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=maven&theme=light" width="48" height="48" alt="Maven" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=prisma&theme=light" width="48" height="48" alt="Prisma" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=postgres&theme=light" width="48" height="48" alt="PostgreSQL" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql&theme=light" width="48" height="48" alt="MySQL" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=firebase&theme=light" width="48" height="48" alt="Firebase" />
+</p>
 
-<img src="https://img.shields.io/badge/JWT-EAE6DA?style=flat-square&logo=jsonwebtokens&logoColor=141413" alt="JWT" />
-<img src="https://img.shields.io/badge/Canva-EAE6DA?style=flat-square&logo=canva&logoColor=141413" alt="Canva" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git&theme=light" width="48" height="48" alt="Git" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=github&theme=light" width="48" height="48" alt="GitHub" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode&theme=light" width="48" height="48" alt="VS Code" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=npm&theme=light" width="48" height="48" alt="npm" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=postman&theme=light" width="48" height="48" alt="Postman" />&nbsp;
+  <img src="assets/jwt.svg" width="48" height="48" alt="JWT" />&nbsp;
+  <img src="assets/jira.svg" width="48" height="48" alt="Jira" />
+</p>
 
 </div>
 
